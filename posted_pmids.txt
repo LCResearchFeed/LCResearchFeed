@@ -130,6 +130,7 @@
 42869415
 42927133
 42942118
+43079581
 PMC10406961
 PMC11814416
 PMC11925477
@@ -235,7 +236,9 @@ https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.1957
 https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.1964966/full
 https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.1984178/full
 https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.1984598/full
+https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.1994938/full
 https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.1995668/full
+https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.2010686/full
 https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.2025243/full
 https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.1809451/full
 https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.1813032/full
@@ -252,10 +255,12 @@ https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2026.19
 https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2026.1853951/full
 https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2026.1882710/full
 https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2026.1913553/full
+https://www.frontiersin.org/journals/oncology/articles/10.3389/fonc.2026.1987620/full
 https://www.frontiersin.org/journals/pediatrics/articles/10.3389/fped.2026.1710900/full
 https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2026.1852220/full
 https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2026.1939700/full
 https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2026.1968156/full
+https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2026.2000698/full
 https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.1822376/full
 https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.1901917/full
 https://www.frontiersin.org/journals/rehabilitation-sciences/articles/10.3389/fresc.2026.1898250/full
@@ -275,5 +280,6 @@ https://www.nature.com/articles/s41598-026-71661-5
 https://www.nature.com/articles/s41598-026-72320-5
 https://www.nature.com/articles/s41598-026-73807-x
 https://www.nature.com/articles/s41598-026-76481-1
+https://www.nature.com/articles/s41598-026-77483-9
 https://www.nature.com/articles/s43856-026-01761-w
 https://www.nature.com/articles/s44220-026-00675-9
