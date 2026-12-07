@@ -126,11 +126,13 @@
 42652045
 42657238
 42668009
+42826923
 42845832
 42869415
 42927133
 42942118
 43079581
+43109725
 PMC10406961
 PMC11814416
 PMC11925477
@@ -214,6 +216,7 @@ doi-10.64898/2025.12.04.25341650
 doi-10.64898/2026.03.09.710460
 doi-10.64898/2026.04.27.721205
 doi-10.64898/2026.09.28.26364044
+doi-10.64898/2026.11.24.26368572
 https://link.springer.com/article/10.1007/s40279-026-02487-4
 https://recovercovid.org/publications/early-hhv-6-igg-and-iga-responses-during-acute-sars-cov-2-infection-relation-long
 https://recovercovid.org/publications/evaluation-steroids-acute-covid-prevention-long-covid-children-ehr-and-pediatric
@@ -225,7 +228,9 @@ https://recovercovid.org/publications/sustained-reduction-cardiopulmonary-fitnes
 https://recovercovid.org/publications/timing-long-covid-improvement-prospectively-followed-recover-adult-participants
 https://www.frontiersin.org/journals/bioengineering-and-biotechnology/articles/10.3389/fbioe.2026.1812439/full
 https://www.frontiersin.org/journals/bioinformatics/articles/10.3389/fbinf.2026.1915857/full
+https://www.frontiersin.org/journals/cell-and-developmental-biology/articles/10.3389/fcell.2026.2037902/full
 https://www.frontiersin.org/journals/cellular-and-infection-microbiology/articles/10.3389/fcimb.2026.1896480/full
+https://www.frontiersin.org/journals/cellular-and-infection-microbiology/articles/10.3389/fcimb.2026.2030965/full
 https://www.frontiersin.org/journals/endocrinology/articles/10.3389/fendo.2026.1899115/full
 https://www.frontiersin.org/journals/endocrinology/articles/10.3389/fendo.2026.1916915/full
 https://www.frontiersin.org/journals/endocrinology/articles/10.3389/fendo.2026.1926365/full
@@ -258,6 +263,7 @@ https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.1921822
 https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.1964697/full
 https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.1969888/full
 https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2026.1923299/full
+https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2026.2030475/full
 https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2026.1853951/full
 https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2026.1882710/full
 https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2026.1913553/full
@@ -280,6 +286,7 @@ https://www.nature.com/articles/s41467-026-77925-y
 https://www.nature.com/articles/s41577-026-01326-x
 https://www.nature.com/articles/s41582-026-01243-6
 https://www.nature.com/articles/s41586-026-10740-z
+https://www.nature.com/articles/s41586-026-11447-x
 https://www.nature.com/articles/s41598-026-38800-4
 https://www.nature.com/articles/s41598-026-67210-9
 https://www.nature.com/articles/s41598-026-71661-5
