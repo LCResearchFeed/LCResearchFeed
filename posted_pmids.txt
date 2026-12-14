@@ -133,6 +133,7 @@
 42942118
 43079581
 43109725
+43159308
 PMC10406961
 PMC11814416
 PMC11925477
@@ -251,6 +252,7 @@ https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.1994
 https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.1995668/full
 https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.2010686/full
 https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.2025243/full
+https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.2042047/full
 https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.1809451/full
 https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.1813032/full
 https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.1824498/full
@@ -264,9 +266,12 @@ https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.1964697
 https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.1969888/full
 https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2026.1923299/full
 https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2026.2030475/full
+https://www.frontiersin.org/journals/molecular-biosciences/articles/10.3389/fmolb.2026.2054000/full
 https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2026.1853951/full
 https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2026.1882710/full
 https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2026.1913553/full
+https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2026.1986467/full
+https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2026.2017320/full
 https://www.frontiersin.org/journals/oncology/articles/10.3389/fonc.2026.1987620/full
 https://www.frontiersin.org/journals/pediatrics/articles/10.3389/fped.2026.1710900/full
 https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2026.1852220/full
